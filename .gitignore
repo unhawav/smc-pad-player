@@ -1,0 +1,62 @@
+# SMC Pad Player — este repositório é SÓ CÓDIGO.
+# Nenhum sample/áudio de terceiro entra aqui, nem CC0: kits e loops são
+# colocados localmente em app/src/main/assets/ (ver assets/kits/README.md
+# e assets/loops/README.md) e ficam fora do versionamento.
+
+# --- Áudio / samples: bloqueio total, em qualquer pasta ---
+*.wav
+*.wave
+*.mp3
+*.ogg
+*.oga
+*.flac
+*.m4a
+*.aac
+*.aif
+*.aiff
+*.opus
+*.mid
+*.midi
+*.spc
+samples/
+packs/
+app/src/main/assets/kits/*/
+app/src/main/assets/loops/*.ogg
+app/src/main/assets/loops/*.wav
+# ...mas os READMEs que explicam o layout esperado são versionados:
+!app/src/main/assets/kits/README.md
+!app/src/main/assets/loops/README.md
+
+# --- Packs e arquivos compactados ---
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# --- Build / APK ---
+build/
+*.apk
+*.aab
+*.dex
+*.class
+
+# --- Assinatura / segredos: nunca versionar ---
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+local.properties
+.env
+.env.*
+
+# --- IDE / SO ---
+.idea/
+.gradle/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
