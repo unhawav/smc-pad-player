@@ -8,9 +8,9 @@
 
 [![Versão](https://img.shields.io/badge/vers%C3%A3o-v2.41-111111?style=flat-square)](https://github.com/unhawav/smc-pad-player)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f?style=flat-square)](LICENSE)
-[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white))
-[![Java puro](https://img.shields.io/badge/Java-puro%2C%20sem%20Gradle-ed8b00?style=flat-square&logo=openjdk&logoColor=white))
-[![MIDI BLE e USB](https://img.shields.io/badge/MIDI-BLE%20%7C%20USB-6e40c9?style=flat-square))
+[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
+[![Java puro](https://img.shields.io/badge/Java-puro%2C%20sem%20Gradle-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
+[![MIDI BLE e USB](https://img.shields.io/badge/MIDI-BLE%20%7C%20USB-6e40c9?style=flat-square)
 
 **[Português](#português) · [English](#english)**
 
