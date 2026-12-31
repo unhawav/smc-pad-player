@@ -164,7 +164,11 @@ O app é gratuito e open source, feito nas horas vagas. Se ele valeu alguma
 coisa pra você e quiser retribuir, qualquer valor ajuda a manter o projeto
 vivo (e o café do próximo kit):
 
-*Canais de apoio (Pix e Ko-fi) em breve — por enquanto, estrela, divulgação e vídeo tocando já ajudam demais.*
+**Pix (chave aleatória):**
+
+```
+a597ecc8-9c6c-4bc6-abbe-7b683bd42657
+```
 
 Doação é totalmente opcional — usar, divulgar e contribuir já é apoio de
 sobra. Obrigado!
@@ -304,7 +308,11 @@ The app is free and open source, built in spare time. If it was worth
 something to you and you'd like to give back, any amount helps keep the
 project alive (and funds the next kit's coffee):
 
-*Support channels (Pix and Ko-fi) coming soon — for now, a star, a share and a video of you playing already help a lot.*
+**Pix (random key, Brazil):**
+
+```
+a597ecc8-9c6c-4bc6-abbe-7b683bd42657
+```
 
 Donating is entirely optional — using, sharing and contributing is already
 plenty of support. Thank you!
