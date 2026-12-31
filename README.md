@@ -1,20 +1,32 @@
-# SMC Pad Player
+<div align="center">
+
+# 🎛️ SMC Pad Player
 
 **Transforme o M-Vave SMC-PAD 16 num instrumento de fingerdrumming no Android — plugou, tocou.**
+
 *Turn the M-Vave SMC-PAD 16 into a fingerdrumming instrument on Android — plug in and play.*
 
-[Português](#português) · [English](#english)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-v2.41-111111?style=flat-square)](https://github.com/unhawav/smc-pad-player)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f?style=flat-square)](LICENSE)
+[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white))
+[![Java puro](https://img.shields.io/badge/Java-puro%2C%20sem%20Gradle-ed8b00?style=flat-square&logo=openjdk&logoColor=white))
+[![MIDI BLE e USB](https://img.shields.io/badge/MIDI-BLE%20%7C%20USB-6e40c9?style=flat-square))
+
+**[Português](#português) · [English](#english)**
 
 Feito por **[@unha.wav](https://www.instagram.com/unha.wav/)** (dj unha) ·
-Instagram: [@unha.wav](https://www.instagram.com/unha.wav/) ·
-Reddit: [u/unha_wav](https://www.reddit.com/user/unha_wav/)
+Instagram [@unha.wav](https://www.instagram.com/unha.wav/) ·
+Reddit [u/unha_wav](https://www.reddit.com/user/unha_wav/)
 
-> ⚠️ **Projeto independente, sem afiliação com a M-VAVE.** SMC Pad Player não é
+</div>
+
+> [!WARNING]
+> **Projeto independente, sem afiliação com a M-VAVE.** SMC Pad Player não é
 > um produto oficial, não é endossado nem suportado pela M-VAVE ou por qualquer
 > fabricante de hardware. "SMC-PAD 16" e "M-VAVE" são marcas dos seus respectivos
 > donos, citadas aqui só para indicar compatibilidade. Use por sua conta e risco.
 >
-> ⚠️ *Independent project, not affiliated with M-VAVE. Not an official product,
+> *Independent project, not affiliated with M-VAVE. Not an official product,
 > not endorsed or supported by M-VAVE or any hardware maker. "SMC-PAD 16" and
 > "M-VAVE" are trademarks of their respective owners, mentioned only to indicate
 > compatibility. Use at your own risk.*
@@ -32,7 +44,16 @@ Nasceu de uma frustração simples: o controlador é ótimo e barato, mas não t
 um app decente pra tocar ele no celular. Então virou um instrumento de verdade:
 kits, loops, sampler, gravação estilo MPC e sequenciador — tudo no bolso.
 
-### Recursos
+| | |
+|---|---|
+| 🎛️ **Hardware** | M-Vave SMC-PAD 16 — 16 pads, 8 knobs, bancos A–D |
+| 🔌 **Conexão** | Bluetooth MIDI (BLE) ou USB MIDI, zero configuração |
+| 📱 **Android** | 8.0 ou mais novo (minSdk 26), app nativo em Java puro |
+| 🥁 **Dentro** | 5 kits, loops, sampler, gravação estilo MPC, sequenciador |
+| 🎚️ **Latência** | AudioTrack low-latency, thread de áudio dedicada, DSP em Java |
+| 📄 **Licença** | [MIT](LICENSE) — código aberto, de verdade |
+
+### ✨ Recursos
 
 - **Plug & play de verdade** — BLE MIDI e USB MIDI detectados sozinhos; pads,
   knobs (CC30–45) e botões mapeados sem configurar nada. Velocity preservada,
@@ -68,10 +89,8 @@ kits, loops, sampler, gravação estilo MPC e sequenciador — tudo no bolso.
 - **Latência levada a sério** — AudioTrack em modo low-latency, buffers
   pré-carregados em float, thread de áudio dedicada, DSP em Java (sem NDK).
 
-### Screenshots
+### 📸 Screenshots
 
-<!-- TODO(deozin): soltar os prints em docs/screenshots/ e descomentar a tabela.
-     Lista sugerida em docs/screenshots/README.md. -->
 *Em breve — prints da tela principal, Gravar, ♪ Loops e Biblioteca.*
 *(Vídeo de demonstração também a caminho.)*
 
@@ -81,14 +100,14 @@ kits, loops, sampler, gravação estilo MPC e sequenciador — tudo no bolso.
 | ![Principal](docs/screenshots/01-principal.png) | ![Gravar](docs/screenshots/02-gravar.png) | ![Loops](docs/screenshots/03-loops.png) | ![Biblioteca](docs/screenshots/04-biblioteca.png) |
 -->
 
-### Instalação
+### 📲 Instalação
 
 Baixe o APK da página de Releases *(quando publicada)*, abra no celular e
 permita "instalar de fontes desconhecidas" para o app que abrir o arquivo.
 Android 8.0+ (minSdk 26). Permissões: Bluetooth (MIDI BLE), microfone (gravar
 voz/chop) e localização apenas no Android ≤ 10 (exigência antiga do BLE).
 
-### Build a partir do código
+### 🛠️ Build a partir do código
 
 Requer **JDK 17** e **Android SDK** (build-tools 34.0.0, platform android-34).
 Sem Gradle: `javac + aapt2 + d8 + zipalign + apksigner`, com verificação de
@@ -101,7 +120,7 @@ export ANDROID_SDK=/caminho/do/android-sdk
 # APK assinado (debug, gerado localmente) em build/smc-pad-player.apk
 ```
 
-### Sobre os samples (importante)
+### 🎧 Sobre os samples (importante)
 
 Este repositório é **só código — nenhum sample de terceiro é versionado aqui**,
 nem mesmo os de licença livre. Os kits e os loops Cordas+Baixo da versão
@@ -145,19 +164,18 @@ O app é gratuito e open source, feito nas horas vagas. Se ele valeu alguma
 coisa pra você e quiser retribuir, qualquer valor ajuda a manter o projeto
 vivo (e o café do próximo kit):
 
-- **Pix:** `TODO(deozin): chave Pix aqui` <!-- preencher antes de publicar -->
-- **Ko-fi:** `TODO(deozin): https://ko-fi.com/SEU_USUARIO` <!-- preencher antes de publicar -->
+*Canais de apoio (Pix e Ko-fi) em breve — por enquanto, estrela, divulgação e vídeo tocando já ajudam demais.*
 
 Doação é totalmente opcional — usar, divulgar e contribuir já é apoio de
 sobra. Obrigado!
 
-### Licença
+### 📄 Licença
 
 [MIT](LICENSE) — use, modifique e distribua livremente, mantendo o aviso de
 copyright. O código é MIT; samples que você importar continuam sendo dos
 respectivos donos e sob as licenças deles.
 
-### Autor
+### 👤 Autor
 
 **Deozin — [@unha.wav](https://www.instagram.com/unha.wav/)** (dj unha),
 produtor de rap/trap de Sorocaba/SP. Beats, visualizers e esse app:
@@ -178,7 +196,16 @@ there was no decent app to actually play it on a phone. So it became a real
 instrument — kits, loops, sampler, MPC-style recording and a step sequencer,
 all in your pocket.
 
-### Features
+| | |
+|---|---|
+| 🎛️ **Hardware** | M-Vave SMC-PAD 16 — 16 pads, 8 knobs, banks A–D |
+| 🔌 **Connection** | Bluetooth MIDI (BLE) or USB MIDI, zero setup |
+| 📱 **Android** | 8.0 or newer (minSdk 26), native plain-Java app |
+| 🥁 **Inside** | 5 kits, loops, sampler, MPC-style recording, step sequencer |
+| 🎚️ **Latency** | Low-latency AudioTrack, dedicated audio thread, DSP in Java |
+| 📄 **License** | [MIT](LICENSE) — truly open source |
+
+### ✨ Features
 
 - **True plug & play** — BLE MIDI and USB MIDI auto-detected; pads, knobs
   (CC30–45) and buttons mapped with zero setup. Velocity preserved, on-screen
@@ -211,20 +238,18 @@ all in your pocket.
 - **Latency taken seriously** — low-latency AudioTrack, preloaded float
   buffers, dedicated audio thread, DSP in Java (no NDK).
 
-### Screenshots
+### 📸 Screenshots
 
-<!-- TODO(deozin): drop screenshots in docs/screenshots/ and uncomment the
-     table in the Portuguese section above. Shot list: docs/screenshots/README.md -->
 *Coming soon — main screen, Record, ♪ Loops and Library. Demo video on the way too.*
 
-### Install
+### 📲 Install
 
 Download the APK from the Releases page *(once published)*, open it on your
 phone and allow "install from unknown sources" for the app opening the file.
 Android 8.0+ (minSdk 26). Permissions: Bluetooth (BLE MIDI), microphone
 (voice/chop recording), and location only on Android ≤ 10 (legacy BLE requirement).
 
-### Build from source
+### 🛠️ Build from source
 
 Requires **JDK 17** and the **Android SDK** (build-tools 34.0.0, platform
 android-34). No Gradle: `javac + aapt2 + d8 + zipalign + apksigner`, with DEX
@@ -237,7 +262,7 @@ export ANDROID_SDK=/path/to/android-sdk
 # Debug-signed APK (generated locally) at build/smc-pad-player.apk
 ```
 
-### About samples (important)
+### 🎧 About samples (important)
 
 This repository is **code only — no third-party samples are versioned here**,
 not even freely licensed ones. The official build's kits and Strings+Bass
@@ -279,19 +304,18 @@ The app is free and open source, built in spare time. If it was worth
 something to you and you'd like to give back, any amount helps keep the
 project alive (and funds the next kit's coffee):
 
-- **Pix (Brazil):** `TODO(deozin): Pix key here` <!-- fill in before publishing -->
-- **Ko-fi:** `TODO(deozin): https://ko-fi.com/YOUR_USERNAME` <!-- fill in before publishing -->
+*Support channels (Pix and Ko-fi) coming soon — for now, a star, a share and a video of you playing already help a lot.*
 
 Donating is entirely optional — using, sharing and contributing is already
 plenty of support. Thank you!
 
-### License
+### 📄 License
 
 [MIT](LICENSE) — use, modify and distribute freely, keeping the copyright
 notice. The code is MIT; samples you import remain their owners' property
 under their own licenses.
 
-### Author
+### 👤 Author
 
 **Deozin — [@unha.wav](https://www.instagram.com/unha.wav/)** (dj unha),
 rap/trap producer from Sorocaba, Brazil. Beats, visualizers and this app:
@@ -300,4 +324,10 @@ Reddit: [u/unha_wav](https://www.reddit.com/user/unha_wav/)
 
 ---
 
-*SMC Pad Player v2.41 · @unha.wav*
+<div align="center">
+
+**SMC Pad Player v2.41** · feito por [@unha.wav](https://www.instagram.com/unha.wav/) 🎧
+
+*Plugou, tocou. / Plug in and play.*
+
+</div>
