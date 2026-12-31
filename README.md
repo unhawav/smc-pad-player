@@ -6,7 +6,7 @@
 
 *Transforme o M-Vave SMC-PAD 16 num instrumento de fingerdrumming no Android — plugou, tocou.*
 
-[![Version](https://img.shields.io/badge/version-v2.41-111111?style=flat-square)](https://github.com/unhawav/smc-pad-player)
+[![Version](https://img.shields.io/badge/version-v2.50-111111?style=flat-square)](https://github.com/unhawav/smc-pad-player)
 [![MIT License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
 [![Plain Java](https://img.shields.io/badge/Java-plain%2C%20no%20Gradle-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
@@ -76,7 +76,34 @@ all in your pocket.
   category/folder (beats, drum hits, loops, multis…), persistent library,
   blank-kit builder, per-pad sample picker with preview.
 - **Sampler** — chop any loop/sample into 8 or 16 boom-bap-style slices, with
-  vocal/bass removal.
+  vocal/bass removal. Clicking a loop opens it straight in the Sampler
+  (Bank D, so drums/loops/voice banks stay untouched), with pair preview,
+  bass chopping and whole-loop-to-pad actions right on the loop's row.
+- **Sampler, pro controls** — original key detection with confidence, target
+  pitch display (Am +3 st → Cm), per-chop attack/release/volume/filter and
+  time-stretch (50%–200% duration, pitch unchanged), apply-to-all-16, and a
+  choke toggle: a new chop cuts the previous one, drums never choke each
+  other. Large MP3s load with streaming decode and a memory cap with a clear
+  warning instead of crashing.
+- **Per-pad sound shaping** — every pad has its own volume, 8-band EQ and FX;
+  copy EQ/FX from any pad to any other. Master stays global.
+- **Bank latch** — hold PAD BANK + top-row pad to lock banks A/B/C/D (the
+  hardware bank is momentary; the app latches it), so chops in C/D stay
+  playable from the physical pads. Recorded notes remember their bank:
+  record and play chops over drums, each note sounding from its own bank,
+  and playback lights only light the active bank.
+- **Autosave** — the full session (kit, bank, BPM/swing, track with per-note
+  banks, sampler chops, per-pad EQ/FX/volume, loops, mute/solo) restores on
+  reopen, no reloading. Named projects stay manual and separate — autosave
+  never overwrites them.
+- **Categorized main screen** — Sounds / Create / Project / Settings tabs
+  with compact options inside each; transport (Play/Stop/REC/**Track**/BPM),
+  knobs, banks A–D and the 16 pads always stay visible, with the Track
+  button highlighted so the track editor is never buried in a menu. The
+  "More" screen is category cards you swipe through.
+- **Knobs that feel right** — proportional, velocity-sensitive response with
+  no dead zone: slow turns are fine-grained, fast turns sweep, direction
+  changes respond instantly.
 - **MPC-style live recording** — REC/Overdub, TC (1/32–1/8 quantization or
   free), swing, quantize already-recorded hits, on-screen erase, undo/redo,
   independent bars, ready-made boom bap patterns, WAV export, saved projects.
@@ -231,7 +258,35 @@ kits, loops, sampler, gravação estilo MPC e sequenciador — tudo no bolso.
   categoria/pasta (Beats, drum hits, loops, multis…), biblioteca persistente,
   montar kit em branco, escolher sample por pad com preview.
 - **Sampler** — chopa qualquer loop/sample em 8 ou 16 fatias estilo boom bap,
-  com tirar voz/baixo do material.
+  com tirar voz/baixo do material. Clicar num loop abre ele direto no
+  Sampler (Banco D, sem pisar bateria/loops/voz), com ouvir o par, choppar
+  o baixo e mandar o loop inteiro pra um pad direto na linha do loop.
+- **Sampler, controles pro** — detecção do tom original com % de confiança,
+  pitch mostrando o tom alvo (Am +3 st → Cm), attack/release/volume/filter
+  por chop e time-stretch (50%–200% de duração sem mudar o tom), aplicar em
+  todos os 16 pads, e botão de choke: chop novo corta o anterior, bateria
+  nunca corta bateria. MP3 grande carrega com decode streaming e teto de
+  memória com aviso claro, sem crashar.
+- **Som por pad** — cada pad tem volume, EQ de 8 bandas e FX próprios; dá
+  pra copiar EQ/FX de qualquer pad pra qualquer outro. Master continua
+  global.
+- **Latch de banco** — segurar PAD BANK + pad da fileira de cima trava os
+  bancos A/B/C/D (no hardware o banco é momentâneo; o app trava), então os
+  chops do C/D ficam tocáveis nos pads físicos. Nota gravada guarda o banco
+  dela: grava e toca chop sobre bateria, cada nota soando do seu banco, e a
+  luz do playback só acende no banco ativo.
+- **Autosave** — a sessão completa (kit, banco, BPM/swing, trilha com banco
+  das notas, chops do sampler, EQ/FX/volume por pad, loops, mute/solo)
+  restaura ao reabrir, sem recarregar nada. Projeto com nome continua manual
+  e separado — autosave nunca sobrescreve.
+- **Principal em abas** — Sons / Criar / Projeto / Ajustes, com as opções
+  compactas dentro de cada aba; transporte (Play/Stop/REC/**Trilha**/BPM),
+  knobs, bancos A–D e os 16 pads sempre visíveis, com o botão Trilha em
+  destaque pra nunca ficar enterrado em menu. O "Mais" virou cards por
+  categoria deslizando.
+- **Knobs com sensação certa** — resposta proporcional e sensível à
+  velocidade, sem zona morta: giro devagar é fino, giro rápido varre,
+  inversão de direção responde na hora.
 - **Gravar ao vivo estilo MPC** — REC/Overdub, TC (quantização 1/32–1/8 ou
   livre), swing, quantizar hits já gravados, apagar na tela, undo/redo,
   compassos independentes, patterns boom bap prontos, exportar WAV e salvar
@@ -357,7 +412,7 @@ Reddit: [u/unha_wav](https://www.reddit.com/user/unha_wav/)
 
 <div align="center">
 
-**SMC Pad Player v2.41** · made by [@unha.wav](https://www.instagram.com/unha.wav/) 🎧
+**SMC Pad Player v2.50** · made by [@unha.wav](https://www.instagram.com/unha.wav/) 🎧
 
 *Plug in and play. / Plugou, tocou.*
 
