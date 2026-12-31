@@ -162,6 +162,17 @@ a597ecc8-9c6c-4bc6-abbe-7b683bd42657
 Donating is entirely optional — using, sharing and contributing is already
 plenty of support. Thank you!
 
+### 🗺️ Roadmap
+
+- **Community plugins** — a plugin system so the community can build and
+  share its own **synths and FX** for the app: new instruments and effects
+  made by whoever wants to contribute, not just the built-in ones.
+- **Documentation** — proper docs are coming: how the app is structured, how
+  to build it, and how to write a plugin once the plugin system lands.
+
+No fixed dates — this is a spare-time project. Ideas and PRs are welcome in
+the issues.
+
 ### 📄 License
 
 [MIT](LICENSE) — use, modify and distribute freely, keeping the copyright
@@ -316,6 +327,18 @@ a597ecc8-9c6c-4bc6-abbe-7b683bd42657
 
 Doação é totalmente opcional — usar, divulgar e contribuir já é apoio de
 sobra. Obrigado!
+
+### 🗺️ Roadmap
+
+- **Plugins da comunidade** — um sistema de plugins pra comunidade criar e
+  compartilhar seus próprios **synths e FX** pro app: instrumentos e efeitos
+  novos feitos por quem quiser contribuir, não só os que já vêm embutidos.
+- **Documentação** — docs de verdade estão a caminho: como o app é
+  estruturado, como fazer o build e como escrever um plugin quando o sistema
+  de plugins chegar.
+
+Sem data fechada — é um projeto feito nas horas vagas. Ideias e PRs são
+bem-vindos nas issues.
 
 ### 📄 Licença
 
