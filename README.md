@@ -114,6 +114,19 @@ all in your pocket.
 - **Latency taken seriously** — low-latency AudioTrack, preloaded float
   buffers, dedicated audio thread, DSP in Java (no NDK).
 
+### Changelog
+
+**v2.51–v2.58 (in testing)**
+- Playback lights now follow recorded notes from any bank, including the
+  physical pad LEDs.
+- New Project button (clears patterns, keeps your kit).
+- 14 ready kits, including synthesized TR-808 and TR-909, boom bap and
+  dusty fingers — no sample packs to assemble.
+- Exportable MIDI monitor log (copy or send as .txt), for debugging
+  knob behavior on real hardware.
+- Known issue, still open: pausing mid-turn and resuming can make the
+  knobs respond wrong. Fix in progress, tested on device before release.
+
 ### 📸 Screenshots
 
 *Coming soon — main screen, Record, ♪ Loops and Library. Demo video on the way too.*
@@ -298,6 +311,20 @@ kits, loops, sampler, gravação estilo MPC e sequenciador — tudo no bolso.
   FULL LEVEL, persistência de kits/atribuições entre aberturas.
 - **Latência levada a sério** — AudioTrack em modo low-latency, buffers
   pré-carregados em float, thread de áudio dedicada, DSP em Java (sem NDK).
+
+### Changelog
+
+**v2.51–v2.58 (em teste)**
+- Luzes do playback seguem as notas gravadas de qualquer banco,
+  inclusive o LED físico dos pads.
+- Botão Novo projeto (limpa os padrões, mantém o kit).
+- 14 kits prontos, incluindo TR-808 e TR-909 sintetizados, boom bap e
+  dusty fingers — sem montar pack na mão.
+- Log do monitor MIDI exportável (copiar ou enviar em .txt), pra
+  depurar o comportamento dos knobs no hardware real.
+- Problema conhecido, ainda aberto: pausar no meio do giro e retomar
+  pode fazer os knobs responderem errado. Correção em andamento,
+  testada no aparelho antes de publicar.
 
 ### 📸 Screenshots
 
